@@ -1,0 +1,124 @@
+{
+    "notifications": [
+        {
+            "ID": "b747101d-163e-41b6-8f1f-7f4574aadf85",
+            "Type": "Result",
+            "Message": "external",
+            "Timestamp": "2026-06-23 16:28:14"
+        },
+        {
+            "ID": "ad8780fa-3002-4fe8-9cbf-7fa836d206fb",
+            "Type": "Result",
+            "Message": "external",
+            "Timestamp": "2026-06-23 12:27:48"
+        },
+        {
+            "ID": "cd7be232-6146-4150-9f7c-18ff8b4ff28c",
+            "Type": "Result",
+            "Message": "project-review",
+            "Timestamp": "2026-06-23 14:26:17"
+        },
+        {
+            "ID": "9e279f3e-7c4d-45dd-90d8-66493b0f5fac",
+            "Type": "Result",
+            "Message": "project-review",
+            "Timestamp": "2026-06-24 01:56:04"
+        },
+        {
+            "ID": "8a977eaa-8fd3-4038-80da-bcf1acf189ca",
+            "Type": "Result",
+            "Message": "internal",
+            "Timestamp": "2026-06-23 16:25:51"
+        },
+        {
+            "ID": "801a1abd-b3d6-41b0-92d7-b195ee784682",
+            "Type": "Result",
+            "Message": "external",
+            "Timestamp": "2026-06-24 03:25:25"
+        },
+        {
+            "ID": "adcdc8a4-31d2-49cc-8252-371037649851",
+            "Type": "Result",
+            "Message": "external",
+            "Timestamp": "2026-06-24 02:54:20"
+        },
+        {
+            "ID": "f6219330-6963-48ef-b36a-a5c2532bf254",
+            "Type": "Result",
+            "Message": "project-review",
+            "Timestamp": "2026-06-23 19:53:41"
+        },
+        {
+            "ID": "b6898478-5d91-476e-9d46-6d7be3c7563f",
+            "Type": "Result",
+            "Message": "project-review",
+            "Timestamp": "2026-06-23 11:23:28"
+        },
+        {
+            "ID": "9c598f1b-7d1f-4295-ada7-f6bf9f57f592",
+            "Type": "Result",
+            "Message": "external",
+            "Timestamp": "2026-06-24 01:23:15"
+        },
+        {
+            "ID": "fcec8ec9-939f-47fc-898c-6018aff774f0",
+            "Type": "Result",
+            "Message": "mid-sem",
+            "Timestamp": "2026-06-24 05:51:57"
+        },
+        {
+            "ID": "fce84a86-c05c-44ba-ad2c-e9aee285c952",
+            "Type": "Result",
+            "Message": "end-sem",
+            "Timestamp": "2026-06-23 17:51:44"
+        },
+        {
+            "ID": "5d8a9848-98d9-453d-96a8-5d6f3931c13e",
+            "Type": "Result",
+            "Message": "internal",
+            "Timestamp": "2026-06-23 22:21:18"
+        },
+        {
+            "ID": "dd75321a-b675-4801-bc53-ec46c8624fd7",
+            "Type": "Result",
+            "Message": "end-sem",
+            "Timestamp": "2026-06-24 03:50:00"
+        },
+        {
+            "ID": "7e2f8b47-2a0c-4bba-810f-1f722ca4fdae",
+            "Type": "Result",
+            "Message": "end-sem",
+            "Timestamp": "2026-06-24 00:19:21"
+        },
+        {
+            "ID": "b82554ce-f5b9-4452-b1fe-f133f4463e01",
+            "Type": "Result",
+            "Message": "internal",
+            "Timestamp": "2026-06-23 15:19:08"
+        },
+        {
+            "ID": "99e7e073-feea-4fef-9989-2176608e5408",
+            "Type": "Result",
+            "Message": "mid-sem",
+            "Timestamp": "2026-06-23 11:48:55"
+        },
+        {
+            "ID": "617eecff-cc8d-4637-8c13-c7c6a44c1573",
+            "Type": "Result",
+            "Message": "external",
+            "Timestamp": "2026-06-24 05:48:03"
+        },
+        {
+            "ID": "c297efc0-e191-4027-8a00-d269ad0511cd",
+            "Type": "Result",
+            "Message": "external",
+            "Timestamp": "2026-06-23 09:17:37"
+        },
+        {
+            "ID": "6016b674-d9fb-4e8a-98aa-b4e68c3bf47b",
+            "Type": "Result",
+            "Message": "end-sem",
+            "Timestamp": "2026-06-23 12:16:32"
+        }
+    ]
+}

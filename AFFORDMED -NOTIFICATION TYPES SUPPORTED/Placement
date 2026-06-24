@@ -1,0 +1,124 @@
+{
+    "notifications": [
+        {
+            "ID": "dd0641b8-9c45-4343-9d95-b017a4b61bf7",
+            "Type": "Placement",
+            "Message": "Marriott International Inc. hiring",
+            "Timestamp": "2026-06-23 23:29:06"
+        },
+        {
+            "ID": "4ff8f143-9c38-4304-bba3-a077fe57fc7e",
+            "Type": "Placement",
+            "Message": "Advanced Micro Devices Inc. hiring",
+            "Timestamp": "2026-06-23 14:58:40"
+        },
+        {
+            "ID": "5ccaf637-b4d4-4a56-96e5-1a136c000590",
+            "Type": "Placement",
+            "Message": "TSMC hiring",
+            "Timestamp": "2026-06-23 07:27:35"
+        },
+        {
+            "ID": "d0f93dcd-88b0-416d-b420-984f43f1615d",
+            "Type": "Placement",
+            "Message": "Tesla Inc. hiring",
+            "Timestamp": "2026-06-23 14:27:22"
+        },
+        {
+            "ID": "e5d80f2d-194b-43a8-9a7c-21cc56c0d399",
+            "Type": "Placement",
+            "Message": "TSMC hiring",
+            "Timestamp": "2026-06-23 17:57:09"
+        },
+        {
+            "ID": "b148d003-9d12-469f-b540-255278a3aefa",
+            "Type": "Placement",
+            "Message": "Marvell Technology Inc. hiring",
+            "Timestamp": "2026-06-23 17:26:43"
+        },
+        {
+            "ID": "7d33eb27-a037-414c-b6fb-9499db121573",
+            "Type": "Placement",
+            "Message": "PayPal Holdings Inc. hiring",
+            "Timestamp": "2026-06-24 04:54:59"
+        },
+        {
+            "ID": "a9bd779c-1724-4cf2-ba8a-b634071b0996",
+            "Type": "Placement",
+            "Message": "Amazon.com Inc. hiring",
+            "Timestamp": "2026-06-24 02:24:46"
+        },
+        {
+            "ID": "c0bec020-1051-4143-8dfa-e62bf0bc1e40",
+            "Type": "Placement",
+            "Message": "Tesla Inc. hiring",
+            "Timestamp": "2026-06-23 18:54:33"
+        },
+        {
+            "ID": "12fb8522-eaf9-4547-b6dd-a4551b8132aa",
+            "Type": "Placement",
+            "Message": "Tesla Inc. hiring",
+            "Timestamp": "2026-06-24 03:52:36"
+        },
+        {
+            "ID": "dd48711b-1580-4f3e-9d33-b0443fcd1b2d",
+            "Type": "Placement",
+            "Message": "Eli Lilly and Company hiring",
+            "Timestamp": "2026-06-23 22:50:52"
+        },
+        {
+            "ID": "9e3ebecd-ae59-4abc-aa01-0f5421d629b3",
+            "Type": "Placement",
+            "Message": "Tesla Inc. hiring",
+            "Timestamp": "2026-06-23 23:20:26"
+        },
+        {
+            "ID": "57eef95c-95d2-4f61-85d2-a87b1574d5a9",
+            "Type": "Placement",
+            "Message": "Booking Holdings Inc. hiring",
+            "Timestamp": "2026-06-23 07:20:13"
+        },
+        {
+            "ID": "258910e8-b4b1-4107-93ac-8af0faea52bd",
+            "Type": "Placement",
+            "Message": "Nvidia Corporation hiring",
+            "Timestamp": "2026-06-23 12:49:34"
+        },
+        {
+            "ID": "19cc9cca-fa9d-40a3-9652-0e8568ef061b",
+            "Type": "Placement",
+            "Message": "Advanced Micro Devices Inc. hiring",
+            "Timestamp": "2026-06-23 17:18:29"
+        },
+        {
+            "ID": "eb6e3ee6-cc2d-48fc-a416-d94d187ae8c6",
+            "Type": "Placement",
+            "Message": "Broadcom Inc. hiring",
+            "Timestamp": "2026-06-23 06:48:16"
+        },
+        {
+            "ID": "60c11b88-989f-42f3-8365-b264a781fe38",
+            "Type": "Placement",
+            "Message": "Apple Inc. hiring",
+            "Timestamp": "2026-06-24 01:47:50"
+        },
+        {
+            "ID": "5e82e6fd-a6e5-4b7d-ba99-1caebe312a76",
+            "Type": "Placement",
+            "Message": "Marriott International Inc. hiring",
+            "Timestamp": "2026-06-23 22:17:11"
+        },
+        {
+            "ID": "a7ed487d-4543-418c-bae6-584cbb535500",
+            "Type": "Placement",
+            "Message": "Meta Platforms Inc. hiring",
+            "Timestamp": "2026-06-23 21:16:45"
+        },
+        {
+            "ID": "882a4507-f02e-4ce4-a74a-586fc8c2c6ff",
+            "Type": "Placement",
+            "Message": "TSMC hiring",
+            "Timestamp": "2026-06-23 16:44:22"
+        }
+    ]
+}
